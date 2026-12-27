@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year 2027 – Send a Wish</title>
+<meta name="description" content="Create a personal Happy New Year 2027 wish and share it with a link.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Fredoka:wght@600&family=Jost:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<main>
+<section id="home">
+  <div class="hero">
+    <div class="year" role="img" aria-label="2027"><span>20</span><span>27</span></div>
+    <h1 class="gold">HAPPY<small>New Year</small></h1>
+    <p>Make someone’s New Year a little more special.</p>
+    <button class="main" id="start">Create a New Year Wish</button>
+  </div>
+  <div class="card" id="maker" hidden>
+    <form id="form" novalidate>
+      <h2>Write your wish</h2>
+      <div class="col">
+      <div><label for="to">Recipient’s name</label><input id="to" maxlength="40" placeholder="Who are you wishing this year?"></div>
+      <fieldset><legend>Choose a ready-made wish</legend><div class="wishes" id="wishes"></div></fieldset>
+      </div>
+      <div class="col">
+      <div><label for="own">Or write your own (this replaces the choice above)</label><textarea id="own" maxlength="500" placeholder="Your message"></textarea></div>
+      <div><label for="from">Your name (optional)</label><input id="from" maxlength="40"></div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="main">Create My Wish ✨</button>
+      </div>
+    </form>
+    <div id="share" hidden>
+      <h2>Your wish is ready</h2>
+      <p class="name" id="pTo"></p><p class="msg" id="pMsg"></p><p class="name" id="pFrom"></p>
+      <label for="link">Sharing link</label><input id="link" readonly>
+      <div class="row"><button class="main" id="copy">Copy Link</button><button id="send">Share</button><button id="see">Preview</button><button id="edit">Edit wish</button></div>
+      <p id="status" role="status"></p>
+    </div>
+  </div>
+</section>
+<section id="greet" hidden>
+  <div class="hero">
+    <p id="lead">Someone has a special wish for you…</p>
+    <div class="year" id="big" role="img" aria-label="2027"><span>20</span><span>27</span></div>
+    <h1 class="gold">HAPPY<small>New Year</small></h1>
+    <button id="open" class="main">Open your wish</button>
+  </div>
+  <div id="letter" hidden>
+    <div class="card" id="words">
+      <h2 class="name" id="gTo"></h2><p class="msg" id="gMsg"></p><p class="name" id="gFrom"></p>
+    </div>
+    <p>Liked this little surprise?</p>
+    <div class="row"><button class="main make">✨ Make Yours</button></div>
+  </div>
+</section>
+<footer>Made with love for the New Year 2027<br><a href="https://github.com/Night-Fury-code" target="_blank" rel="noopener noreferrer">Night Fury's GitHub</a></footer>
+</main>
+<button id="sound" aria-pressed="false">Music off</button>
+<script src="script.js"></script>
+</body>
+</html>
